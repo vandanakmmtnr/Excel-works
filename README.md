@@ -1,30 +1,21 @@
-# Excel Data Analysis Projects
+# Excel Works
 
-Welcome to my Excel Data Analysis Portfolio!
-
-This repository showcases my practical work and learning in Microsoft Excel, focusing on data analysis, data cleaning, and dashboard creation.
+## About This Repository
+This repository contains my Excel practice works, assignments, and projects completed during my Data Analytics learning journey.
 
 ## Tools Used
 - Microsoft Excel
 
-## Skills & Concepts
-- Data Cleaning
-- Data Analysis
-- Excel Formulas and Functions
-- Sorting and Filtering
-- Conditional Formatting
-- Data Visualization
-- Dashboard Creation
+## Works Included
 
-## Projects
+| No. | Excel Work | Description |
+|---|---|---|
+| 1 | VLOOKUP Practice | Practicing data lookup functions |
+| 2 | Data Cleaning | Cleaning and organizing datasets |
+| 3 | Retail Sales Dashboard | Analyzing and visualizing sales data |
+| 4 | Online Retail Sales Analysis | Excel-based sales analysis |
 
-### 1. Online Retail Sales Analysis
-An Excel-based sales analysis project focused on exploring retail sales data and presenting insights through organized analysis and dashboard visualization.
 
-**Tool:** Microsoft Excel
 
-## About Me
-I am a Data Analytics enthusiast interested in transforming raw data into meaningful insights and supporting data-driven decision-making.
-
-## Connect With Me
-- GitHub: https://github.com/vandanakmmtnr
+## Purpose
+To improve my Excel skills and build a practical portfolio for Data Analyst opportunities.
